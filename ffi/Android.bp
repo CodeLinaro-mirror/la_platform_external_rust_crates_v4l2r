@@ -24,7 +24,7 @@ rust_library {
         "libanyhow",
         "libenv_logger",
         "liblog_rust",
-        "libnix",
+        "libnix_0_29_0",
         "libv4l2r",
     ],
     apex_available: [
@@ -52,7 +52,7 @@ rust_ffi_static {
         "libanyhow",
         "libenv_logger",
         "liblog_rust",
-        "libnix",
+        "libnix_0_29_0",
         "libv4l2r",
     ],
     apex_available: [
@@ -85,7 +85,7 @@ rust_test {
         "libanyhow",
         "libenv_logger",
         "liblog_rust",
-        "libnix",
+        "libnix_0_29_0",
         "libv4l2r",
     ],
 }

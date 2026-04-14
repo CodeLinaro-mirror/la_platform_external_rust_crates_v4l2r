@@ -3,6 +3,7 @@
 
 package {
     default_applicable_licenses: ["external_rust_crates_v4l2r_license"],
+    default_team: "trendy_team_android_rust",
 }
 
 rust_library {
@@ -16,7 +17,7 @@ rust_library {
     rustlibs: [
         "libanyhow",
         "liblog_rust",
-        "libnix",
+        "libnix_0_29_0",
         "libthiserror",
         "libv4l2r",
     ],
@@ -44,7 +45,7 @@ rust_test {
     rustlibs: [
         "libanyhow",
         "liblog_rust",
-        "libnix",
+        "libnix_0_29_0",
         "libthiserror",
         "libv4l2r",
     ],
