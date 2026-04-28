@@ -23,7 +23,7 @@ rust_library {
         "libanyhow",
         "libbitflags",
         "liblog_rust",
-        "libnix_0_29_0",
+        "libnix",
         "libthiserror",
     ],
     proc_macros: [
@@ -62,7 +62,7 @@ rust_test {
         "libbitflags",
         "libenv_logger",
         "liblog_rust",
-        "libnix_0_29_0",
+        "libnix",
         "libthiserror",
         "libv4l2r_utils",
     ],

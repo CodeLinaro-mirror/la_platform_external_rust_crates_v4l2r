@@ -17,7 +17,7 @@ rust_library {
     rustlibs: [
         "libanyhow",
         "liblog_rust",
-        "libnix_0_29_0",
+        "libnix",
         "libthiserror",
         "libv4l2r",
     ],
@@ -45,7 +45,7 @@ rust_test {
     rustlibs: [
         "libanyhow",
         "liblog_rust",
-        "libnix_0_29_0",
+        "libnix",
         "libthiserror",
         "libv4l2r",
     ],

@@ -88,8 +88,7 @@ impl Device {
 
         let fd = open(path, flags, Mode::empty())?;
 
-        // Safe because we are constructing a file from Fd we just opened.
-        Ok(Device::new(unsafe { File::from_raw_fd(fd) })?)
+        Ok(Device::new(fd.into())?)
     }
 
     /// Returns the capabilities of the device, i.e. the result of QUERYCAPS.
